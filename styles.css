@@ -100,6 +100,10 @@ li::marker{color:var(--green-500)}
 .orb-item{position:absolute;left:50%;top:270px;width:150px;margin-left:-75px;margin-top:-62px;z-index:3;display:flex;flex-direction:column;align-items:center;opacity:0;transform:scale(.3);pointer-events:none;transition:transform .45s cubic-bezier(.2,.9,.3,1.2),opacity .3s}
 .badge{width:78px;height:78px;border-radius:50%;background:#fff;border:2px solid var(--green-200);box-shadow:var(--shadow);padding:12px;display:flex;align-items:center;justify-content:center;transition:border-color .2s,transform .2s}
 .badge img{width:100%;height:100%;object-fit:contain}
+.badge.dark{padding:0;overflow:hidden;background:#0f2019}
+.badge.dark img{object-fit:cover}
+.card-logo img.rounded{border-radius:10px}
+.lead-card img.dark{padding:0;object-fit:cover;background:#0f2019}
 .badge.fit{padding:6px}
 .badge.txt{padding:0;font-family:"Space Grotesk";font-weight:700;font-size:.95rem;color:#fff;background:linear-gradient(135deg,var(--green-700),var(--green-500));border-color:#fff}
 .label{margin-top:-9px;position:relative;background:var(--green-50);border:1px solid var(--green-200);color:var(--green-900);border-radius:999px;padding:6px 12px;font-size:.68rem;font-weight:600;line-height:1.25;text-align:center;box-shadow:0 6px 14px -8px rgba(5,150,105,.4)}
